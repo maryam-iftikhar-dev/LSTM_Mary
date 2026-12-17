@@ -1,0 +1,394 @@
+ BELLHOP/BELLHOP3D
+
+ BELLHOP- UWA                                                                    
+ frequency =   6000.     Hz
+
+ Dummy parameter NMedia =            1
+
+     Spline approximation to SSP
+     Attenuation units: dB/wavelength
+     THORP volume attenuation added
+ AttenWT
+     VACUUM
+
+ Depth =      90.00 m
+
+ Sound speed profile:
+      z         alphaR      betaR     rho        alphaI     betaI
+     (m)         (m/s)      (m/s)   (g/cm^3)      (m/s)     (m/s)
+
+      0.00      1540.00      0.00     1.00       0.0000    0.0000
+     20.00      1539.50      0.00     1.00       0.0000    0.0000
+     30.00      1536.00      0.00     1.00       0.0000    0.0000
+     50.00      1530.00      0.00     1.00       0.0000    0.0000
+     70.00      1527.00      0.00     1.00       0.0000    0.0000
+     90.00      1526.00      0.00     1.00       0.0000    0.0000
+
+                                 ( RMS roughness =   0.00     )
+     ACOUSTO-ELASTIC half-space
+     90.00      1550.00      0.00     1.50       0.8000    0.0000
+
+ __________________________________________________________________________
+
+    Number of Source   z-coordinates, Sz =            6
+    Source   z-coordinates, Sz (m)
+                 7.00000       17.0000       27.0000       37.0000    
+   47.0000       57.0000    
+
+
+ __________________________________________________________________________
+
+    Number of Receiver z-coordinates, Rz =            1
+    Receiver z-coordinates, Rz (m)
+                 15.0000    
+
+
+ __________________________________________________________________________
+
+    Number of Receiver r-coordinates, Rr =            6
+    Receiver r-coordinates, Rr (km)
+                 2.05000       2.25000       2.45000       2.65000    
+   2.85000       3.05000    
+
+
+ Arrivals calculation, ASCII  file output
+ Geometric hat beams in Cartesian coordinates
+ Point source (cylindrical coordinates)
+ Rectilinear receiver grid: Receivers at Rr( : ) x Rz( : )
+ __________________________________________________________________________
+
+    Number of beams in elevation   =         3660
+    Beam take-off angles (degrees)
+  -50.0000      -49.9727      -49.9453      -49.9180      -49.8907    
+  -49.8634      -49.8360      -49.8087      -49.7814      -49.7540    
+          ... 
+   50.0000    
+
+ __________________________________________________________________________
+
+
+ Step length,       deltas =   0.000     m
+
+ Maximum ray depth, Box%z  =   95.00     m
+ Maximum ray range, Box%r  =   3.250    km
+ No beam shift in effect
+
+
+ Step length,       deltas =   9.000     m (automatically selected)
+
+ ( Maximum # of arrivals =      3333333 )
+
+Tracing beam       1    -50.00
+
+ Geometric hat beams                     
+ HalfWidth  =    171.44571609470117     
+ epsilonOpt =                (0.0000000000000000,554056939.66262412)
+ EpsMult    =    1.0000000000000000     
+
+Tracing beam      74    -48.00
+Tracing beam     147    -46.01
+Tracing beam     220    -44.01
+Tracing beam     293    -42.02
+Tracing beam     366    -40.02
+Tracing beam     439    -38.03
+Tracing beam     512    -36.03
+Tracing beam     585    -34.04
+Tracing beam     658    -32.04
+Tracing beam     731    -30.05
+Tracing beam     804    -28.05
+Tracing beam     877    -26.06
+Tracing beam     950    -24.06
+Tracing beam    1023    -22.07
+Tracing beam    1096    -20.07
+Tracing beam    1169    -18.08
+Tracing beam    1242    -16.08
+Tracing beam    1315    -14.09
+Tracing beam    1388    -12.09
+Tracing beam    1461    -10.10
+Tracing beam    1534     -8.10
+Tracing beam    1607     -6.11
+Tracing beam    1680     -4.11
+Tracing beam    1753     -2.12
+Tracing beam    1826     -0.12
+Tracing beam    1899      1.87
+Tracing beam    1972      3.87
+Tracing beam    2045      5.86
+Tracing beam    2118      7.86
+Tracing beam    2191      9.85
+Tracing beam    2264     11.85
+Tracing beam    2337     13.84
+Tracing beam    2410     15.84
+Tracing beam    2483     17.83
+Tracing beam    2556     19.83
+Tracing beam    2629     21.82
+Tracing beam    2702     23.82
+Tracing beam    2775     25.81
+Tracing beam    2848     27.81
+Tracing beam    2921     29.80
+Tracing beam    2994     31.80
+Tracing beam    3067     33.79
+Tracing beam    3140     35.79
+Tracing beam    3213     37.78
+Tracing beam    3286     39.78
+Tracing beam    3359     41.77
+Tracing beam    3432     43.77
+Tracing beam    3505     45.76
+Tracing beam    3578     47.76
+Tracing beam    3651     49.75
+Tracing beam       1    -50.00
+Tracing beam      74    -48.00
+Tracing beam     147    -46.01
+Tracing beam     220    -44.01
+Tracing beam     293    -42.02
+Tracing beam     366    -40.02
+Tracing beam     439    -38.03
+Tracing beam     512    -36.03
+Tracing beam     585    -34.04
+Tracing beam     658    -32.04
+Tracing beam     731    -30.05
+Tracing beam     804    -28.05
+Tracing beam     877    -26.06
+Tracing beam     950    -24.06
+Tracing beam    1023    -22.07
+Tracing beam    1096    -20.07
+Tracing beam    1169    -18.08
+Tracing beam    1242    -16.08
+Tracing beam    1315    -14.09
+Tracing beam    1388    -12.09
+Tracing beam    1461    -10.10
+Tracing beam    1534     -8.10
+Tracing beam    1607     -6.11
+Tracing beam    1680     -4.11
+Tracing beam    1753     -2.12
+Tracing beam    1826     -0.12
+Tracing beam    1899      1.87
+Tracing beam    1972      3.87
+Tracing beam    2045      5.86
+Tracing beam    2118      7.86
+Tracing beam    2191      9.85
+Tracing beam    2264     11.85
+Tracing beam    2337     13.84
+Tracing beam    2410     15.84
+Tracing beam    2483     17.83
+Tracing beam    2556     19.83
+Tracing beam    2629     21.82
+Tracing beam    2702     23.82
+Tracing beam    2775     25.81
+Tracing beam    2848     27.81
+Tracing beam    2921     29.80
+Tracing beam    2994     31.80
+Tracing beam    3067     33.79
+Tracing beam    3140     35.79
+Tracing beam    3213     37.78
+Tracing beam    3286     39.78
+Tracing beam    3359     41.77
+Tracing beam    3432     43.77
+Tracing beam    3505     45.76
+Tracing beam    3578     47.76
+Tracing beam    3651     49.75
+Tracing beam       1    -50.00
+Tracing beam      74    -48.00
+Tracing beam     147    -46.01
+Tracing beam     220    -44.01
+Tracing beam     293    -42.02
+Tracing beam     366    -40.02
+Tracing beam     439    -38.03
+Tracing beam     512    -36.03
+Tracing beam     585    -34.04
+Tracing beam     658    -32.04
+Tracing beam     731    -30.05
+Tracing beam     804    -28.05
+Tracing beam     877    -26.06
+Tracing beam     950    -24.06
+Tracing beam    1023    -22.07
+Tracing beam    1096    -20.07
+Tracing beam    1169    -18.08
+Tracing beam    1242    -16.08
+Tracing beam    1315    -14.09
+Tracing beam    1388    -12.09
+Tracing beam    1461    -10.10
+Tracing beam    1534     -8.10
+Tracing beam    1607     -6.11
+Tracing beam    1680     -4.11
+Tracing beam    1753     -2.12
+Tracing beam    1826     -0.12
+Tracing beam    1899      1.87
+Tracing beam    1972      3.87
+Tracing beam    2045      5.86
+Tracing beam    2118      7.86
+Tracing beam    2191      9.85
+Tracing beam    2264     11.85
+Tracing beam    2337     13.84
+Tracing beam    2410     15.84
+Tracing beam    2483     17.83
+Tracing beam    2556     19.83
+Tracing beam    2629     21.82
+Tracing beam    2702     23.82
+Tracing beam    2775     25.81
+Tracing beam    2848     27.81
+Tracing beam    2921     29.80
+Tracing beam    2994     31.80
+Tracing beam    3067     33.79
+Tracing beam    3140     35.79
+Tracing beam    3213     37.78
+Tracing beam    3286     39.78
+Tracing beam    3359     41.77
+Tracing beam    3432     43.77
+Tracing beam    3505     45.76
+Tracing beam    3578     47.76
+Tracing beam    3651     49.75
+Tracing beam       1    -50.00
+Tracing beam      74    -48.00
+Tracing beam     147    -46.01
+Tracing beam     220    -44.01
+Tracing beam     293    -42.02
+Tracing beam     366    -40.02
+Tracing beam     439    -38.03
+Tracing beam     512    -36.03
+Tracing beam     585    -34.04
+Tracing beam     658    -32.04
+Tracing beam     731    -30.05
+Tracing beam     804    -28.05
+Tracing beam     877    -26.06
+Tracing beam     950    -24.06
+Tracing beam    1023    -22.07
+Tracing beam    1096    -20.07
+Tracing beam    1169    -18.08
+Tracing beam    1242    -16.08
+Tracing beam    1315    -14.09
+Tracing beam    1388    -12.09
+Tracing beam    1461    -10.10
+Tracing beam    1534     -8.10
+Tracing beam    1607     -6.11
+Tracing beam    1680     -4.11
+Tracing beam    1753     -2.12
+Tracing beam    1826     -0.12
+Tracing beam    1899      1.87
+Tracing beam    1972      3.87
+Tracing beam    2045      5.86
+Tracing beam    2118      7.86
+Tracing beam    2191      9.85
+Tracing beam    2264     11.85
+Tracing beam    2337     13.84
+Tracing beam    2410     15.84
+Tracing beam    2483     17.83
+Tracing beam    2556     19.83
+Tracing beam    2629     21.82
+Tracing beam    2702     23.82
+Tracing beam    2775     25.81
+Tracing beam    2848     27.81
+Tracing beam    2921     29.80
+Tracing beam    2994     31.80
+Tracing beam    3067     33.79
+Tracing beam    3140     35.79
+Tracing beam    3213     37.78
+Tracing beam    3286     39.78
+Tracing beam    3359     41.77
+Tracing beam    3432     43.77
+Tracing beam    3505     45.76
+Tracing beam    3578     47.76
+Tracing beam    3651     49.75
+Tracing beam       1    -50.00
+Tracing beam      74    -48.00
+Tracing beam     147    -46.01
+Tracing beam     220    -44.01
+Tracing beam     293    -42.02
+Tracing beam     366    -40.02
+Tracing beam     439    -38.03
+Tracing beam     512    -36.03
+Tracing beam     585    -34.04
+Tracing beam     658    -32.04
+Tracing beam     731    -30.05
+Tracing beam     804    -28.05
+Tracing beam     877    -26.06
+Tracing beam     950    -24.06
+Tracing beam    1023    -22.07
+Tracing beam    1096    -20.07
+Tracing beam    1169    -18.08
+Tracing beam    1242    -16.08
+Tracing beam    1315    -14.09
+Tracing beam    1388    -12.09
+Tracing beam    1461    -10.10
+Tracing beam    1534     -8.10
+Tracing beam    1607     -6.11
+Tracing beam    1680     -4.11
+Tracing beam    1753     -2.12
+Tracing beam    1826     -0.12
+Tracing beam    1899      1.87
+Tracing beam    1972      3.87
+Tracing beam    2045      5.86
+Tracing beam    2118      7.86
+Tracing beam    2191      9.85
+Tracing beam    2264     11.85
+Tracing beam    2337     13.84
+Tracing beam    2410     15.84
+Tracing beam    2483     17.83
+Tracing beam    2556     19.83
+Tracing beam    2629     21.82
+Tracing beam    2702     23.82
+Tracing beam    2775     25.81
+Tracing beam    2848     27.81
+Tracing beam    2921     29.80
+Tracing beam    2994     31.80
+Tracing beam    3067     33.79
+Tracing beam    3140     35.79
+Tracing beam    3213     37.78
+Tracing beam    3286     39.78
+Tracing beam    3359     41.77
+Tracing beam    3432     43.77
+Tracing beam    3505     45.76
+Tracing beam    3578     47.76
+Tracing beam    3651     49.75
+Tracing beam       1    -50.00
+Tracing beam      74    -48.00
+Tracing beam     147    -46.01
+Tracing beam     220    -44.01
+Tracing beam     293    -42.02
+Tracing beam     366    -40.02
+Tracing beam     439    -38.03
+Tracing beam     512    -36.03
+Tracing beam     585    -34.04
+Tracing beam     658    -32.04
+Tracing beam     731    -30.05
+Tracing beam     804    -28.05
+Tracing beam     877    -26.06
+Tracing beam     950    -24.06
+Tracing beam    1023    -22.07
+Tracing beam    1096    -20.07
+Tracing beam    1169    -18.08
+Tracing beam    1242    -16.08
+Tracing beam    1315    -14.09
+Tracing beam    1388    -12.09
+Tracing beam    1461    -10.10
+Tracing beam    1534     -8.10
+Tracing beam    1607     -6.11
+Tracing beam    1680     -4.11
+Tracing beam    1753     -2.12
+Tracing beam    1826     -0.12
+Tracing beam    1899      1.87
+Tracing beam    1972      3.87
+Tracing beam    2045      5.86
+Tracing beam    2118      7.86
+Tracing beam    2191      9.85
+Tracing beam    2264     11.85
+Tracing beam    2337     13.84
+Tracing beam    2410     15.84
+Tracing beam    2483     17.83
+Tracing beam    2556     19.83
+Tracing beam    2629     21.82
+Tracing beam    2702     23.82
+Tracing beam    2775     25.81
+Tracing beam    2848     27.81
+Tracing beam    2921     29.80
+Tracing beam    2994     31.80
+Tracing beam    3067     33.79
+Tracing beam    3140     35.79
+Tracing beam    3213     37.78
+Tracing beam    3286     39.78
+Tracing beam    3359     41.77
+Tracing beam    3432     43.77
+Tracing beam    3505     45.76
+Tracing beam    3578     47.76
+Tracing beam    3651     49.75
+
+ CPU Time =        1.19    s
